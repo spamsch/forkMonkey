@@ -1,8 +1,8 @@
 {
-  "dna_hash": "434a145242abebe4",
+  "dna_hash": "c579512c2a7238aa",
   "generation": 2,
   "age_days": 0,
-  "mutation_count": 220,
+  "mutation_count": 221,
   "rarity_score": 51.66666666666667,
   "parent_id": "1fc3679bbb7d211c",
   "traits": {
@@ -15,7 +15,7 @@
       "rarity": "uncommon"
     },
     "accessory": {
-      "value": "monocle",
+      "value": "crown",
       "rarity": "uncommon"
     },
     "pattern": {
@@ -32,9 +32,9 @@
     }
   },
   "streak": {
-    "current": 2,
+    "current": 3,
     "best": 347,
-    "last_date": "2026-12-05"
+    "last_date": "2026-12-06"
   },
-  "last_updated": "2026-12-05T06:47:14.380094"
+  "last_updated": "2026-12-06T06:34:29.415255"
 }

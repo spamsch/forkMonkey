@@ -1,8 +1,8 @@
 {
   "generation": 2,
   "parent_id": "1fc3679bbb7d211c",
-  "dna_hash": "13358169a18c8b38",
-  "mutation_count": 224,
+  "dna_hash": "f8ea7c7e37daec03",
+  "mutation_count": 225,
   "birth_timestamp": 493158,
   "traits": {
     "body_color": {
@@ -26,9 +26,9 @@
       "gene_sequence": "bda652b7"
     },
     "background": {
-      "value": "dimension_rift",
+      "value": "heaven",
       "rarity": "legendary",
-      "gene_sequence": "574fa46a"
+      "gene_sequence": "7e04d118"
     },
     "special": {
       "value": "energy",
